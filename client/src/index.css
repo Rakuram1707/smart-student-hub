@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-gray-900 antialiased;
+  }
+}
+
+.glass-card {
+  @apply bg-white bg-opacity-70 backdrop-blur-md border border-gray-200 rounded-xl shadow-sm;
+}
+
+.btn-primary {
+  @apply bg-primary hover:bg-indigo-700 text-white font-medium py-2 px-4 rounded-lg transition-all duration-200;
+}
+
+.btn-secondary {
+  @apply bg-secondary hover:bg-emerald-600 text-white font-medium py-2 px-4 rounded-lg transition-all duration-200;
+}
