@@ -14,7 +14,7 @@ Smart Study Hub is a hackathon-ready MVP designed to help students manage their 
 
 ## 🛠️ Tech Stack
 
-- **Frontend**: React (Vite), Tailwind CSS, Lucide Icons, Framer Motion.
+- **Frontend**:HTML, React (Vite), Tailwind CSS, Lucide Icons, Framer Motion.
 - **Backend**: Node.js, Express.
 - **Database**: MongoDB (via Mongoose).
 - **Auth**: JSON Web Tokens (JWT).
